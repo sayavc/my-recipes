@@ -21,10 +21,10 @@ builddeps   :
     - pkgconfig(glib-2.0)
     - pkgconfig(gobject-2.0)
     - pkgconfig(gtk4)
-    - vala
-    - sassc
-    - gobject-introspection-devel
-    - gettext
+    - binary(valac)
+    - binary(sassc)
+    - binary(g-ir-compiler)
+    - binary(msgfmt)
 setup       : |
     %meson -Ddemo=false
 build       : |
