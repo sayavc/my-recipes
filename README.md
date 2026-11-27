@@ -45,6 +45,23 @@ sudo moss repo update
 sudo moss pkg add xmake
 ```
 
+## Chained dependencies
+
+If a package depends an another locally built package, add your local repository to a new `boulder` profile:
+
+```bash 
+boulder profile add \
+  --repo name=volatile,base-uri=https://cdn.aerynos.dev,channel=main,version=stream/volatile,priority=0 \
+  --repo name=local,uri="file://$HOME/.local/share/aeryn-local/stone.index",priority=50 \
+  local-x86_64
+```
+
+Then build against this profile:
+
+```sh
+boulder build -p local-x86_64
+```
+
 ## Note
 
 These packages and recipes are maintained primarily for personal use (or while waiting for upstream package requests/PRs). Use at your own discretion.
