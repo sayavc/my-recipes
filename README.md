@@ -1,0 +1,47 @@
+# my-recipes
+
+Personal [aerynOS](https://aerynos.com/) package repository and `boulder` (`stone.yaml`) recipes for packages not yet available in upstream [`aerynOS/recipes`](https://github.com/aerynOS/recipes).
+
+## Packages
+
+
+## Installation (Binary Repository)
+
+Add the repository to `moss`:
+
+```sh
+sudo moss repo add sayavc https://sayavc.github.io/my-recipes/x86_64/stone.index
+sudo moss repo update
+```
+
+Then install any package from it:
+
+```sh
+sudo moss pkg add xmake
+```
+
+## Building from Source (Optional)
+
+If you prefer to build `.stone` packages locally using `boulder`:
+
+```sh
+git clone https://github.com/sayavc/my-recipes
+cd my-recipes/x/xmake
+boulder build
+```
+
+Index the resulting `.stone` files and add the local directory to `moss`:
+
+```sh
+mkdir -p ~/.local/share/aeryn-local
+cp *.stone ~/.local/share/aeryn-local/
+cd ~/.local/share/aeryn-local
+moss index
+sudo moss repo add local "file://$HOME/.local/share/aeryn-local/stone.index" -p 100
+sudo moss repo update
+sudo moss pkg add xmake
+```
+
+## Note
+
+These packages and recipes are maintained primarily for personal use (or while waiting for upstream package requests/PRs). Use at your own discretion.
