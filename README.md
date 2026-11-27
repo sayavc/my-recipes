@@ -4,6 +4,8 @@ Personal [aerynOS](https://aerynos.com/) package repository and `boulder` (`ston
 
 ## Packages
 
+- `x/xmake` — Cross-platform build utility based on Lua
+- `b/bibata-cursor-theme` — Open-source Material-based cursor theme
 
 ## Installation (Binary Repository)
 
