@@ -1,0 +1,24 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+name        : xmake
+version     : "3.1.2"
+release     : 1
+homepage    : https://xmake.io/
+upstreams   :
+    - https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.tar.gz : 0e068e76c66dddd87573a31b77f37c8c4ebe7d50b0fb48d507dcb902c77e6cc4
+summary     : A cross-platform build utility based on Lua
+description : |
+    Xmake is a lightweight, cross-platform build utility based on Lua.
+    It uses xmake.lua to maintain project builds with a simple and readable syntax.
+license     :
+    - Apache-2.0
+
+setup       : |
+    ./configure --prefix=/usr
+
+build       : |
+    %make
+
+install     : |
+    %make_install
