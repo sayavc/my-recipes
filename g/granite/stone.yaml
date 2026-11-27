@@ -1,0 +1,33 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+name        : granite
+version     : "7.8.1"
+release     : 1
+homepage    : https://github.com/elementary/granite
+upstreams   :
+    - https://github.com/elementary/granite/archive/refs/tags/7.8.1.zip : 1fc7acb824ad603075912f530c2102b0a09064da9c63049cc4ad4c4ea4029617
+summary     : Library that extends GTK with common widgets and utilities
+description : |
+    Granite is a companion library for GTK and GLib. Among other things, it provides complex widgets and convenience functions designed for use in apps built for elementary OS.
+license     : 
+    - LGPL-3.0-or-later
+    - LGPL-3.0-only
+builddeps   :
+    - binary(g-ir-compiler)
+    - pkgconfig(gee-0.8)
+    - pkgconfig(gio-2.0)
+    - pkgconfig(gio-unix-2.0)
+    - pkgconfig(glib-2.0)
+    - pkgconfig(gobject-2.0)
+    - pkgconfig(gtk4)
+    - vala
+    - sassc
+    - gobject-introspection-devel
+    - gettext
+setup       : |
+    %meson -Ddemo=false
+build       : |
+    %meson_build
+install     : |
+    %meson_install

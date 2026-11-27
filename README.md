@@ -6,6 +6,7 @@ Personal [aerynOS](https://aerynos.com/) package repository and `boulder` (`ston
 
 - `x/xmake` — Cross-platform build utility based on Lua
 - `b/bibata-cursor-theme` — Open-source Material-based cursor theme
+- `g/granite` - Library that extends GTK with common widgets and utilities
 
 ## Installation (Binary Repository)
 
