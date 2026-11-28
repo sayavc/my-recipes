@@ -9,6 +9,7 @@ Personal [aerynOS](https://aerynos.com/) package repository and `boulder` (`ston
 - `g/granite` - Library that extends GTK with common widgets and utilities
 - `s/swaync` - A simple GTK based notification daemon for any Wayland compositor
 - `o/ouch` - Painless compression and decompression in the terminal
+- `m/mpvpaper` - A video wallpaper program for wlroots based wayland compositors.
 
 ## Installation (Binary Repository)
 

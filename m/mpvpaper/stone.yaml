@@ -1,0 +1,26 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+name        : mpvpaper
+version     : "1.9"
+release     : 1
+homepage    : https://github.com/GhostNaN/mpvpaper
+upstreams   :
+    - https://github.com/GhostNaN/mpvpaper/archive/refs/tags/1.9.tar.gz : 6de941b54941cfd5d00bac62d10ef47c1338f237dac4c78a7185d0f8d30cd4d1
+summary     : A video wallpaper program for wlroots based wayland compositors.
+description : |
+    mpvpaper is a wallpaper program for wlroots based wayland compositors, such as sway. That allows you to play videos with mpv as your wallpaper.
+license     : GPL-3.0-or-later
+builddeps   :
+    - binary(wayland-scanner)
+    - pkgconfig(egl)
+    - pkgconfig(mpv)
+    - pkgconfig(wayland-client)
+    - pkgconfig(wayland-egl)
+    - pkgconfig(wayland-protocols)
+setup       : |
+    %meson
+build       : |
+    %meson_build
+install     : |
+    %meson_install
