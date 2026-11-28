@@ -5,7 +5,7 @@ Personal [aerynOS](https://aerynos.com/) package repository and `boulder` (`ston
 ## Packages
 
 - `x/xmake` - Cross-platform build utility based on Lua
-- `b/bibata - cursor-theme` — Open-source Material-based cursor theme
+- `b/bibata-cursor-theme` - Open-source Material-based cursor theme
 - `g/granite` - Library that extends GTK with common widgets and utilities
 - `s/swaync` - A simple GTK based notification daemon for any Wayland compositor
 - `o/ouch` - Painless compression and decompression in the terminal
