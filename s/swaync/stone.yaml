@@ -10,31 +10,31 @@ upstreams   :
 summary     : A simple GTK based notification daemon for any Wayland compositor
 description : |
     A simple notification daemon with a GTK gui for notifications and the control center
-license     : 
-    - GPL-3.0-or-later
-    - GPL-3.0-only
+license     : GPL-3.0-or-later
 provides    :
     - swaynotificationcenter
 builddeps   :
+    - binary(blueprint-compiler)
+    - binary(sassc)
+    - binary(valac)
     - pkgconfig(bash-completion)
     - pkgconfig(fish)
-    - pkgconfig(scdoc)
-    - pkgconfig(systemd)
-    - pkgconfig(wayland-scanner)
+    - pkgconfig(gee-0.8)
     - pkgconfig(gtk4-layer-shell-0)
     - pkgconfig(json-glib-1.0)
     - pkgconfig(libadwaita-1)
-    - pkgconfig(granite-7)
     - pkgconfig(libpulse)
-    - binary(valac)
-    - binary(sassc)
-    - binary(blueprint-compiler)
+    - pkgconfig(scdoc)
+    - pkgconfig(systemd)
+    - pkgconfig(wayland-scanner)
 setup       : |
-    %meson 
+    # granite-7 is declared in meson.build but unused in code (upstream #756)
+    sed -i '/granite-7/d' src/meson.build
+    %meson
 build       : |
     %meson_build
 install     : |
     %meson_install
-    install -dm0755 %(installroot)%(datadir)/xdg
+    %install_dir %(installroot)%(datadir)/xdg
     mv %(installroot)%(sysconfdir)/xdg/swaync %(installroot)%(datadir)/xdg/
     rm -rf %(installroot)%(sysconfdir)

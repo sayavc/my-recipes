@@ -9,7 +9,7 @@
 				"binary(valac)",
 				"pkgconfig(bash-completion)",
 				"pkgconfig(fish)",
-				"pkgconfig(granite-7)",
+				"pkgconfig(gee-0.8)",
 				"pkgconfig(gtk4-layer-shell-0)",
 				"pkgconfig(json-glib-1.0)",
 				"pkgconfig(libadwaita-1)",
