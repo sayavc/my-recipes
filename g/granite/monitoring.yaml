@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: MPL-2.0
 
 releases:
-  id: ~ # https://release-monitoring.org/ and use the numeric id in the url of project
+  id: 5410
   rss: https://github.com/elementary/granite/releases.atom
 security:
   cpe:

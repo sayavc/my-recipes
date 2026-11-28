@@ -10,9 +10,7 @@ upstreams   :
 summary     : Library that extends GTK with common widgets and utilities
 description : |
     Granite is a companion library for GTK and GLib. Among other things, it provides complex widgets and convenience functions designed for use in apps built for elementary OS.
-license     : 
-    - LGPL-3.0-or-later
-    - LGPL-3.0-only
+license     : LGPL-3.0-or-later
 builddeps   :
     - binary(g-ir-compiler)
     - pkgconfig(gee-0.8)
