@@ -1,0 +1,21 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+name        : ouch 
+version     : "0.8.3"
+release     : 1
+homepage    : https://github.com/ouch-org/ouch
+upstreams   :
+    - https://github.com/ouch-org/ouch/archive/refs/tags/0.8.3.tar.gz : f695393cbbd89cf5a2095c32235e585a85432ccfb902c78d2a2e9787abbb439c
+summary     : Painless compression and decompression in the terminal
+description : |
+    It's a CLI tool for compressing and decompressing various formats.
+license     : MIT
+networking  : true
+setup       : |
+    %cargo_fetch
+build       : |
+    # Drop non-free unrar to keep the package purely FOSS and avoid C++ toolchain deps
+    %cargo_build --no-default-features --features use_zlib,use_zstd_thin,bzip3
+install     : |
+    %cargo_install
