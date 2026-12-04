@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Vesktop
+GenericName=Internet Messenger
+Comment=Custom Discord desktop app
+Exec=/usr/bin/vesktop %U
+Icon=vesktop
+Terminal=false
+Type=Application
+Categories=Network;InstantMessaging;Chat;
+Keywords=discord;vencord;electron;chat;
+MimeType=x-scheme-handler/discord;
+StartupWMClass=vesktop

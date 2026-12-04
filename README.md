@@ -10,6 +10,7 @@ Personal [aerynOS](https://aerynos.com/) package repository and `boulder` (`ston
 - `s/swaync` - A simple GTK based notification daemon for any Wayland compositor
 - `o/ouch` - Painless compression and decompression in the terminal
 - `m/mpvpaper` - A video wallpaper program for wlroots based wayland compositors.
+- `v/vesktop` - is a custom Discord desktop app
 
 ## Installation (Binary Repository)
 

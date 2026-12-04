@@ -1,0 +1,44 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+name        : vesktop
+version     : "1.7.2"
+release     : 1
+homepage    : https://vesktop.dev
+upstreams   :
+    - https://github.com/Vencord/Vesktop/archive/refs/tags/v1.7.2.tar.gz : 48f38100d7135626d880be366c126f26f9cfa81d3c266209c87d7f4de791ba66
+summary     : Vesktop is a custom Discord desktop app
+description : |
+    Vesktop is a custom Discord App aiming to give you better performance and improve linux support
+license     : GPL-3.0-or-later
+builddeps   :
+    - binary(ar)
+    - binary(pnpm)
+    - binary(tar)
+    - pkgconfig(alsa)
+    - pkgconfig(cups)
+    - pkgconfig(gbm)
+    - pkgconfig(gtk+-3.0)
+    - pkgconfig(libdrm)
+    - pkgconfig(libpulse)
+    - pkgconfig(xscrnsaver)
+    - soname(libcrypt.so.1(x86_64))
+debug       : false
+strip       : false
+networking  : true
+setup       : |
+    pnpm install
+build       : |
+    pnpm package:dir
+install     : |
+    _vesktop_root=%(libdir)/vesktop
+    _vesktop_install=%(installroot)/$_vesktop_root
+
+    %install_dir $_vesktop_install
+    cp -R dist/linux-unpacked/* $_vesktop_install
+
+    %install_dir %(installroot)%(bindir)
+    ln -svf $_vesktop_root/vesktop %(installroot)%(bindir)/vesktop
+
+    %install_file %(pkgdir)/vesktop.desktop %(installroot)%(datadir)/applications/vesktop.desktop
+    %install_file build/icon.svg %(installroot)%(datadir)/icons/hicolor/scalable/apps/vesktop.svg
