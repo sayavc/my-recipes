@@ -1,0 +1,20 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+name        : pypresence
+version     : "4.6.1"
+release     : 1
+homepage    : https://github.com/qwertyquerty/pypresence
+upstreams   :
+    - https://github.com/qwertyquerty/pypresence/archive/refs/tags/v4.6.1.tar.gz : 15d2c8d0fef2e81a6c5c127855b94202c9b6317dc624d677f1fc116ec4113936
+summary     : A Discord Rich Presence Client in Python? Looks like you've come to the right place.
+description : |
+    A complete Discord IPC and Rich Presence wrapper library in Python!
+license     : MIT
+builddeps   :
+    - python(setuptools)
+    - python(wheel)
+build       : |
+    %pyproject_build
+install     : |
+    %pyproject_install

@@ -1,0 +1,52 @@
+/** Human readable report. This is not consumed by boulder */
+{
+	"manifest-version": "0.2",
+	"packages": {
+		"pypresence": {
+			"build-depends": [
+				"python(setuptools)",
+				"python(wheel)"
+			],
+			"files": [
+				"/usr/lib/python3.14/site-packages/pypresence-4.6.1.dist-info/METADATA",
+				"/usr/lib/python3.14/site-packages/pypresence-4.6.1.dist-info/RECORD",
+				"/usr/lib/python3.14/site-packages/pypresence-4.6.1.dist-info/WHEEL",
+				"/usr/lib/python3.14/site-packages/pypresence-4.6.1.dist-info/licenses/LICENSE",
+				"/usr/lib/python3.14/site-packages/pypresence-4.6.1.dist-info/top_level.txt",
+				"/usr/lib/python3.14/site-packages/pypresence-4.6.1.dist-info/zip-safe",
+				"/usr/lib/python3.14/site-packages/pypresence/__init__.py",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/__init__.cpython-314.opt-1.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/__init__.cpython-314.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/baseclient.cpython-314.opt-1.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/baseclient.cpython-314.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/client.cpython-314.opt-1.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/client.cpython-314.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/exceptions.cpython-314.opt-1.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/exceptions.cpython-314.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/payloads.cpython-314.opt-1.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/payloads.cpython-314.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/presence.cpython-314.opt-1.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/presence.cpython-314.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/types.cpython-314.opt-1.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/types.cpython-314.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/utils.cpython-314.opt-1.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/__pycache__/utils.cpython-314.pyc",
+				"/usr/lib/python3.14/site-packages/pypresence/baseclient.py",
+				"/usr/lib/python3.14/site-packages/pypresence/client.py",
+				"/usr/lib/python3.14/site-packages/pypresence/exceptions.py",
+				"/usr/lib/python3.14/site-packages/pypresence/payloads.py",
+				"/usr/lib/python3.14/site-packages/pypresence/presence.py",
+				"/usr/lib/python3.14/site-packages/pypresence/py.typed",
+				"/usr/lib/python3.14/site-packages/pypresence/types.py",
+				"/usr/lib/python3.14/site-packages/pypresence/utils.py"
+			],
+			"name": "pypresence",
+			"provides": [
+				"python(pypresence)"
+			]
+		}
+	},
+	"source-name": "pypresence",
+	"source-release": "1",
+	"source-version": "4.6.1"
+}
