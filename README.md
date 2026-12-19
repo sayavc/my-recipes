@@ -12,6 +12,7 @@ Personal [aerynOS](https://aerynos.com/) package repository and `boulder` (`ston
 - `p/python-pypresence` - A complete Discord IPC and Rich Presence wrapper library in Python!
 - `s/swaync` - A simple GTK based notification daemon for any Wayland compositor
 - `v/vesktop` - is a custom Discord desktop app
+- `x/xdg-desktop-portal-termfilechooser` - backend for choosing files with your favorite file chooser
 - `x/xmake` - Cross-platform build utility based on Lua
 
 ## Installation (Binary Repository)

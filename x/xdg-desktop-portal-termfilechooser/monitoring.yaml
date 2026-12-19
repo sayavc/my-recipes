@@ -1,0 +1,8 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+releases:
+  id: 377242
+  rss: https://github.com/hunkyburrito/xdg-desktop-portal-termfilechooser/releases.atom
+security:
+  cpe: ~ # No CPE found, last checked (2026-12-19)

@@ -1,0 +1,37 @@
+/** Human readable report. This is not consumed by boulder */
+{
+	"manifest-version": "0.2",
+	"packages": {
+		"xdg-desktop-portal-termfilechooser": {
+			"build-depends": [
+				"pkgconfig(inih)",
+				"pkgconfig(systemd)"
+			],
+			"depends": [
+				"interpreter(/usr/lib/ld-linux-x86-64.so.2(x86_64))",
+				"soname(libc.so.6(x86_64))",
+				"soname(libinih.so.0(x86_64))",
+				"soname(libsystemd.so.0(x86_64))"
+			],
+			"files": [
+				"/usr/lib/systemd/user/xdg-desktop-portal-termfilechooser.service",
+				"/usr/lib/xdg-desktop-portal-termfilechooser/xdg-desktop-portal-termfilechooser",
+				"/usr/share/dbus-1/services/org.freedesktop.impl.portal.desktop.termfilechooser.service",
+				"/usr/share/xdg-desktop-portal-termfilechooser/config",
+				"/usr/share/xdg-desktop-portal-termfilechooser/kitty-wrapper.sh",
+				"/usr/share/xdg-desktop-portal-termfilechooser/lf-wrapper.sh",
+				"/usr/share/xdg-desktop-portal-termfilechooser/nnn-wrapper.sh",
+				"/usr/share/xdg-desktop-portal-termfilechooser/ranger-wrapper.sh",
+				"/usr/share/xdg-desktop-portal-termfilechooser/superfile-wrapper.sh",
+				"/usr/share/xdg-desktop-portal-termfilechooser/systemd/xdg-desktop-portal-termfilechooser.service.in",
+				"/usr/share/xdg-desktop-portal-termfilechooser/vifm-wrapper.sh",
+				"/usr/share/xdg-desktop-portal-termfilechooser/yazi-wrapper.sh",
+				"/usr/share/xdg-desktop-portal/portals/termfilechooser.portal"
+			],
+			"name": "xdg-desktop-portal-termfilechooser"
+		}
+	},
+	"source-name": "xdg-desktop-portal-termfilechooser",
+	"source-release": "1",
+	"source-version": "1.5.0"
+}

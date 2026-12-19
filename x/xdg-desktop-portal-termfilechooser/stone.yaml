@@ -1,0 +1,22 @@
+# SPDX-FileCopyrightText: 2026 aerynOS Developers
+# SPDX-License-Identifier: MPL-2.0
+
+name        : xdg-desktop-portal-termfilechooser
+version     : "1.5.0"
+release     : 1
+homepage    : https://github.com/hunkyburrito/xdg-desktop-portal-termfilechooser
+upstreams   :
+    - https://github.com/hunkyburrito/xdg-desktop-portal-termfilechooser/archive/refs/tags/v1.5.0.tar.gz : dfd592b840aee6f3a05319eb593fa3b88da06852cdcae81c26a07618508dc189
+summary     : xdg-desktop-portal backend for choosing files with your favorite terminal file manager.
+description : |
+    xdg-desktop-portal backend for choosing files with your favorite file chooser
+license     : MIT
+builddeps   :
+    - pkgconfig(inih)
+    - pkgconfig(systemd)
+setup       : |
+    %meson
+build       : |
+    %meson_build
+install     : |
+    %meson_install
