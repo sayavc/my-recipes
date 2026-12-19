@@ -4,14 +4,15 @@ Personal [aerynOS](https://aerynos.com/) package repository and `boulder` (`ston
 
 ## Packages
 
-- `x/xmake` - Cross-platform build utility based on Lua
+- `a/aseprite` - Animated sprite editor & pixel art tool (no bin)
 - `b/bibata-cursor-theme` - Open-source Material-based cursor theme
 - `g/granite` - Library that extends GTK with common widgets and utilities
-- `s/swaync` - A simple GTK based notification daemon for any Wayland compositor
-- `o/ouch` - Painless compression and decompression in the terminal
 - `m/mpvpaper` - A video wallpaper program for wlroots based wayland compositors.
-- `v/vesktop` - is a custom Discord desktop app
+- `o/ouch` - Painless compression and decompression in the terminal
 - `p/python-pypresence` - A complete Discord IPC and Rich Presence wrapper library in Python!
+- `s/swaync` - A simple GTK based notification daemon for any Wayland compositor
+- `v/vesktop` - is a custom Discord desktop app
+- `x/xmake` - Cross-platform build utility based on Lua
 
 ## Installation (Binary Repository)
 
